@@ -26,8 +26,9 @@ def converter_length(value, from_unit, to_unit):
     - 'ft' : foot
 
     Example:
-        converter_length(60, 'cm', 'm')  # Returns 0.01
+        converter_length(1, 'cm', 'm')  # Returns 0.01
     """
     millimeters = value * length_units_in_millimeter[from_unit]
     result = millimeters / length_units_in_millimeter[to_unit]
-    return result
+    return int(result) if result.is_integer() else result
+
