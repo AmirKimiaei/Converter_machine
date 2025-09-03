@@ -1,7 +1,3 @@
-
-# s = second, min = minute, h = hour, d = day, wk = week, yr = year 
-#exampel for time_value : (60,'s','yr')
-    
 time_units_in_seconds = {
     's' : 1,
     'min': 60,
@@ -12,6 +8,21 @@ time_units_in_seconds = {
 }
     
 def converter_time(value, from_unit, to_unit):
+    """
+    Converts a time value from one unit to another.
+
+    Supported units:
+    - 's'  : seconds
+    - 'min': minutes
+    - 'h'  : hours
+    - 'd'  : days
+    - 'wk' : weeks
+    - 'yr' : years
+
+    Example:
+        converter_time(60, 's', 'min')  # Returns 1
+    """
     seconds = value * time_units_in_seconds[from_unit]
     result = seconds / time_units_in_seconds[to_unit]
-    return result
+    return int(result) if result.is_integer() else result
+
