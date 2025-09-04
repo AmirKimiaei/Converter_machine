@@ -28,6 +28,13 @@ def converter_length(value, from_unit, to_unit):
     Example:
         converter_length(1, 'cm', 'm')  # Returns 0.01
     """
+    
+    if from_unit == to_unit:
+        return value
+
+    if from_unit not in length_units_in_millimeter or to_unit not in length_units_in_millimeter:
+        raise ValueError("Invalid time unit")
+    
     millimeters = value * length_units_in_millimeter[from_unit]
     result = millimeters / length_units_in_millimeter[to_unit]
     return int(result) if result.is_integer() else result
