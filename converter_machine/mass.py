@@ -20,6 +20,13 @@ def converter_mass(value, from_unit, to_unit):
     Example:
         converter_mass(1000, 'g', 'kg')  # Returns 1
     """
+    
+    if from_unit == to_unit:
+        return value
+
+    if from_unit not in mass_units_in_milligram or to_unit not in mass_units_in_milligram :
+        raise ValueError("Invalid time unit")
+        
     milligram = value * mass_units_in_milligram[from_unit]
     result = milligram / mass_units_in_milligram[to_unit]
     return int(result) if result.is_integer() else result
