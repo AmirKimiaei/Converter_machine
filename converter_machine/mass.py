@@ -1,9 +1,9 @@
 mass_units_in_milligram = {
     'mg' : 1,
-    'g' : 0.001,
-    'kg' : 0.000001,
-    't' : 0.000000001,
-    'lb' : 0.000002204622621848
+    'g' : 1000,
+    'kg' : 1000000,
+    't' : 1000000000,
+    'lb' : 453592.37
 }
     
 def converter_mass(value, from_unit, to_unit):
@@ -25,7 +25,7 @@ def converter_mass(value, from_unit, to_unit):
         return value
 
     if from_unit not in mass_units_in_milligram or to_unit not in mass_units_in_milligram :
-        raise ValueError("Invalid time unit")
+        raise ValueError("Invalid mass unit")
         
     milligram = value * mass_units_in_milligram[from_unit]
     result = milligram / mass_units_in_milligram[to_unit]
