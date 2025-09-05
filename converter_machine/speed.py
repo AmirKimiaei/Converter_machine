@@ -1,12 +1,12 @@
 speed_units_in_meter_per_second = {
     'm/s' : 1,
-    'km/s' : 0.001,
-    'km/h' : 3.6,
-    'mph' : 2.23693629205440229,
-    'fps' : 3.280839895013123359,
-    'ips' : 39.37007874015748031,
-    'Ma' : 0.00293858360270396,
-    'c' : 0.000000003335640951,
+    'km/s' : 1000,
+    'km/h' : 0.277777777777777778,
+    'mph' : 0.44704,
+    'fps' : 0.3048,
+    'ips' : 0.0254,
+    'Ma' : 340.3,
+    'c' : 299792458,
 }
     
 def converter_speed(value, from_unit, to_unit):
@@ -31,7 +31,7 @@ def converter_speed(value, from_unit, to_unit):
         return value
 
     if from_unit not in speed_units_in_meter_per_second or to_unit not in speed_units_in_meter_per_second:
-        raise ValueError("Invalid time unit")
+        raise ValueError("Invalid speed unit")
     
     meter_per_seconds = value * speed_units_in_meter_per_second[from_unit]
     result = meter_per_seconds / speed_units_in_meter_per_second[to_unit]
