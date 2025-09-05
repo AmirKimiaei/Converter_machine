@@ -1,4 +1,4 @@
-length_units_in_Square_millimeter = {
+area_units_in_Square_millimeter = {
     'mm^2' : 1,
     'cm^2' : 0.01,
     'dm^2' : 0.0001,
@@ -11,9 +11,9 @@ length_units_in_Square_millimeter = {
     'ft^2' : 0.000010763910416709,
 }
     
-def converter_length(value, from_unit, to_unit):
+def converter_area(value, from_unit, to_unit):
     """
-    Converts a length value from one unit to another.
+    Converts a area value from one unit to another.
 
     Supported units:
     - 'mm^2' : Square millimeter
@@ -28,15 +28,15 @@ def converter_length(value, from_unit, to_unit):
     - 'ha' : hectare 
     
     Example:
-        converter_length(1, 'cm^2', 'm^2')  # Returns 0.0001
+        converter_area(1, 'cm^2', 'm^2')  # Returns 0.0001
     """
     
     if from_unit == to_unit:
         return value
 
-    if from_unit not in length_units_in_Square_millimeter or to_unit not in length_units_in_Square_millimeter:
+    if from_unit not in area_units_in_Square_millimeter or to_unit not in area_units_in_Square_millimeter:
         raise ValueError("Invalid time unit")
     
-    Square_millimeters = value * length_units_in_Square_millimeter[from_unit]
-    result = Square_millimeters / length_units_in_Square_millimeter[to_unit]
+    Square_millimeters = value * area_units_in_Square_millimeter[from_unit]
+    result = Square_millimeters / area_units_in_Square_millimeter[to_unit]
     return int(result) if result.is_integer() else result
