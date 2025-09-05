@@ -1,0 +1,84 @@
+# =========================
+# Python / VS Code project
+# =========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+**/*.cpython-*.pyc
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pip-wheel-metadata/
+pip-log.txt
+
+# Packaging / distribution
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+wheels/
+share/python-wheels/
+develop-eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+*.cover
+htmlcov/
+.hypothesis/
+.tox/
+
+# Type checking / static analysis
+.mypy_cache/
+.dmypy.json
+.pytype/
+.pyright/
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cython debug symbols
+cython_debug/
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Dotenv / local config (uncomment if you use them)
+# .env
+# .env.*
+# *.env
+
+# Project-specific
+CACHEDIR.TAG
+converter_machine/__pycache__/
+test/__pycache__/
