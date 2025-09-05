@@ -1,13 +1,13 @@
 length_units_in_millimeter = {
     'mm' : 1,
-    'cm' : 0.1,
-    'dm' : 0.01,
-    'm' : 0.001,
-    'km' : 0.000001,
-    'mi' : 0.000000539956803455,
-    'yd' : 0.001093613298337707,
-    'in' : 0.03937007874015748,
-    'ft' : 0.003280839895013123,
+    'cm' : 10,
+    'dm' : 100,
+    'm' : 1000,
+    'km' : 1000000,
+    'mi' : 1609344,
+    'yd' : 914.4,
+    'in' : 25.4,
+    'ft' : 304.8,
 }
     
 def converter_length(value, from_unit, to_unit):
@@ -33,7 +33,7 @@ def converter_length(value, from_unit, to_unit):
         return value
 
     if from_unit not in length_units_in_millimeter or to_unit not in length_units_in_millimeter:
-        raise ValueError("Invalid time unit")
+        raise ValueError("Invalid length unit")
     
     millimeters = value * length_units_in_millimeter[from_unit]
     result = millimeters / length_units_in_millimeter[to_unit]
