@@ -1,4 +1,4 @@
-length_units_in_Cubic_millimeter = {
+volume_units_in_Cubic_millimeter = {
     'mm^3' : 1,
     'cm^3' : 0.001,
     'dm^3' : 0.000001,
@@ -13,9 +13,9 @@ length_units_in_Cubic_millimeter = {
     
 }
     
-def converter_length(value, from_unit, to_unit):
+def converter_volume(value, from_unit, to_unit):
     """
-    Converts a length value from one unit to another.
+    Converts a volume value from one unit to another.
 
     Supported units:
     - 'mm^3' : Cubic millimeter
@@ -31,15 +31,15 @@ def converter_length(value, from_unit, to_unit):
     - 'dl' : deciliter
     
     Example:
-        converter_length(1, 'cm^3', 'm^3')  # Returns 0.000001
+        converter_volume(1, 'cm^3', 'm^3')  # Returns 0.000001
     """
     
     if from_unit == to_unit:
         return value
 
-    if from_unit not in length_units_in_Cubic_millimeter or to_unit not in length_units_in_Cubic_millimeter:
+    if from_unit not in volume_units_in_Cubic_millimeter or to_unit not in volume_units_in_Cubic_millimeter:
         raise ValueError("Invalid time unit")
     
-    Cubic_millimeters = value * length_units_in_Cubic_millimeter[from_unit]
-    result = Cubic_millimeters / length_units_in_Cubic_millimeter[to_unit]
+    Cubic_millimeters = value * volume_units_in_Cubic_millimeter[from_unit]
+    result = Cubic_millimeters / volume_units_in_Cubic_millimeter[to_unit]
     return int(result) if result.is_integer() else result
