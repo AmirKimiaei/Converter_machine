@@ -1,14 +1,14 @@
 area_units_in_Square_millimeter = {
     'mm^2' : 1,
-    'cm^2' : 0.01,
-    'dm^2' : 0.0001,
-    'm^2' : 0.000001,
-    'km^2' : 0.000000000001,
-    'ha' : 0.0000000001,    
-    'mi^2' : 0.00000000000386102,
-    'yd^2' : 0.000001195992246301,
-    'in^2' : 0.0015500031000062,
-    'ft^2' : 0.000010763910416709,
+    'cm^2' :100,
+    'dm^2' : 10000,
+    'm^2' : 1000000,
+    'km^2' : 1000000000000,
+    'ha' : 10000000000,    
+    'mi^2' : 2589988110336,
+    'yd^2' : 836127.36,
+    'in^2' : 645.16,
+    'ft^2' : 92903.04,
 }
     
 def converter_area(value, from_unit, to_unit):
@@ -35,7 +35,7 @@ def converter_area(value, from_unit, to_unit):
         return value
 
     if from_unit not in area_units_in_Square_millimeter or to_unit not in area_units_in_Square_millimeter:
-        raise ValueError("Invalid time unit")
+        raise ValueError("Invalid area unit")
     
     Square_millimeters = value * area_units_in_Square_millimeter[from_unit]
     result = Square_millimeters / area_units_in_Square_millimeter[to_unit]
