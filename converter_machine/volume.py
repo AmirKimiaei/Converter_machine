@@ -25,10 +25,10 @@ def converter_volume(value, from_unit, to_unit):
     - 'yd^3' : Cubic yard
     - 'in^3' : Cubic inch
     - 'ft^3' : Cubic foot
-    - 'l'  : liter
-    - 'ml' : milliliter
-    - 'cl' : centiliter
-    - 'dl' : deciliter
+    - 'L'  : liter
+    - 'cL' : centiliter
+    - 'dL' : deciliter
+    - 'mL' : milliliter
     
     Example:
         converter_volume(1, 'cm^3', 'm^3')  # Returns 0.000001
