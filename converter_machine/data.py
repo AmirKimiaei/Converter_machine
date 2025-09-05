@@ -1,11 +1,11 @@
 data_units_in_bit = {
-    'bit' : 1,
-    'B' : 0.125,
-    'KB' : 0.0001220703,
-    'MB' : 0.0000001192092895,
-    'GB' : 0.0000000001164153218,
-    'TB' : 0.0000000000001136868377,
-    'PB' : 0.0000000000000001110223024,
+    'b' : 1,
+    'B' : 8,
+    'KB' : 8192,
+    'MB' : 8388608,
+    'GB' : 8589934592,
+    'TB' : 8796093022208,
+    'PB' : 8796093022208,
 }
     
 def converter_data(value, from_unit, to_unit):
@@ -29,7 +29,7 @@ def converter_data(value, from_unit, to_unit):
         return value
 
     if from_unit not in data_units_in_bit or to_unit not in data_units_in_bit:
-        raise ValueError("Invalid time unit")
+        raise ValueError("Invalid data unit")
     
     bits = value * data_units_in_bit[from_unit]
     result = bits / data_units_in_bit[to_unit]
