@@ -1,7 +1,7 @@
 ```Markdown
 # Converter 📦
 
-**Converter** is a lightweight and user-friendly Python library for converting between various units of measurement.  
+**Cnverter_machine** is a lightweight and user-friendly Python library for converting between various units of measurement.  
 It supports conversions across multiple categories including:
 
 - ✅ Time (`s`, `min`, `h`, `day`, `week`, `month`, `year`)
