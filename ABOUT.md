@@ -1,6 +1,6 @@
 # 📘 About Converter
 
-**Converter** is a lightweight and intuitive Python library designed to simplify unit conversions across a wide range of categories. Whether you're working on scientific calculations, educational tools, or everyday programming tasks, Converter offers a clean and consistent interface for accurate results.
+**Converter_machine** is a lightweight and intuitive Python library designed to simplify unit conversions across a wide range of categories. Whether you're working on scientific calculations, educational tools, or everyday programming tasks, Converter offers a clean and consistent interface for accurate results.
 
 ---
 
