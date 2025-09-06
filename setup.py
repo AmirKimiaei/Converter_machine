@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name='converter',
+    name='Converter_machine',
     version='1.0.0',
     description='A unit conversion library for time, mass, length, temperature, and more',
     author='Amir M. Kimiaei',
